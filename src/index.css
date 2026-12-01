@@ -1,0 +1,548 @@
+
+/* COLORES DE NAVIDAD MÁGICA */
+:root {
+  --verde: #173D35;
+  --rojo: #8F2935;
+  --dorado: #D6B66C;
+  --crema: #F5EBD8;
+  --oscuro: #252525;
+}
+
+/* CONFIGURACIÓN GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: var(--crema);
+  color: var(--oscuro);
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* TIPOGRAFÍA DE LOS TÍTULOS */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+
+.menu a {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* BOTONES E INPUTS */
+
+button, input {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* ENCABEZADO */
+.encabezado {
+  background-color: var(--verde);
+  color: var(--crema);
+  text-align: center;
+  padding: 35px 15px;
+  border-bottom: 5px solid var(--dorado);
+}
+
+.encabezado h1 {
+  font-size: 38px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.encabezado p {
+  font-size: 17px;
+  color: var(--dorado);
+}
+
+/* MENÚ */
+.menu {
+  background-color: var(--rojo);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background-color: var(--dorado);
+  color: var(--verde);
+}
+
+/* ENLACE DE LA PÁGINA ACTUAL */
+.menu a.active {
+  background-color: var(--dorado);
+  color: var(--verde);
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 25px;
+  min-height: 350px;
+}
+
+/* TÍTULOS */
+main h2 {
+  color: var(--verde);
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+
+/* BIENVENIDA */
+.bienvenida {
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.bienvenida p {
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* CONTENEDOR DE TARJETAS */
+.tarjetas {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 25px;
+}
+
+/* TARJETA PERSONALIZADA */
+.card-navidad {
+  width: 300px;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-bottom: 5px solid var(--dorado);
+  transition: transform 0.3s;
+}
+
+.card-navidad:hover {
+  transform: translateY(-5px);
+}
+
+.card-navidad img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-contenido {
+  padding: 20px;
+}
+
+.card-contenido h3 {
+  color: var(--rojo);
+  margin-bottom: 12px;
+}
+
+.card-contenido p {
+  line-height: 1.6;
+}
+
+/* PÁGINA DEL CARRUSEL */
+.pagina-carrusel {
+  text-align: center;
+}
+
+.texto-carrusel {
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* IMÁGENES */
+.imagen-carrusel {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* CONTENEDOR */
+.pagina-carrusel .carousel {
+  max-width: 850px;
+  margin: 0 auto;
+  background-color: var(--verde);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* PÁGINA GALERÍA */
+.pagina-galeria {
+  text-align: center;
+}
+
+.texto-galeria {
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* CUADRÍCULA */
+.cuadricula-galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* TARJETAS DE IMÁGENES */
+.imagen-galeria {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  border-bottom: 4px solid var(--dorado);
+  transition: transform 0.3s;
+}
+
+.imagen-galeria:hover {
+  transform: scale(1.03);
+}
+
+.imagen-galeria img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.imagen-galeria h3 {
+  color: var(--rojo);
+  padding: 15px;
+  font-size: 18px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 700px) {
+  .cuadricula-galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .cuadricula-galeria {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* PÁGINA INTERACTIVA */
+.pagina-interactiva {
+  text-align: center;
+}
+
+.pagina-interactiva p {
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* TARJETA */
+.tarjeta-interactiva {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 15px;
+  border: 2px solid var(--dorado);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.tarjeta-interactiva label {
+  display: block;
+  color: var(--verde);
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.tarjeta-interactiva input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--dorado);
+  border-radius: 7px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.tarjeta-interactiva button {
+  background-color: var(--rojo);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.tarjeta-interactiva button:hover {
+  background-color: var(--verde);
+}
+
+/* MENSAJE GENERADO */
+.resultado-mensaje {
+  margin-top: 25px;
+  padding: 20px;
+  background-color: var(--crema);
+  border-radius: 10px;
+  color: var(--verde);
+  font-weight: bold;
+  line-height: 1.7;
+}
+
+/* PÁGINA TRADICIONES */
+
+.pagina-tradiciones {
+  padding: 15px 0;
+}
+
+/* PORTADA */
+
+.tradiciones-portada {
+  background: linear-gradient(135deg, #173D35, #28584B);
+  padding: 45px 25px;
+  border-radius: 18px;
+  text-align: center;
+  color: var(--crema);
+  margin-bottom: 40px;
+}
+
+.tradiciones-portada span {
+  color: var(--dorado);
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.tradiciones-portada h2 {
+  color: var(--crema);
+  font-size: 36px;
+  margin: 18px 0;
+}
+
+.tradiciones-portada p {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+/* CONTENIDO */
+
+.tradiciones-contenido > h3 {
+  text-align: center;
+  color: var(--verde);
+  font-size: 25px;
+}
+
+.introduccion-tradiciones {
+  text-align: center;
+  max-width: 700px;
+  margin: 15px auto 30px;
+  line-height: 1.7;
+}
+
+/* CUADRÍCULA */
+
+.grid-tradiciones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* TARJETAS */
+
+.tradicion-card {
+  background-color: white;
+  padding: 25px 20px;
+  border-radius: 14px;
+  border-bottom: 4px solid var(--dorado);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.09);
+  transition: transform 0.3s;
+}
+
+.tradicion-card:hover {
+  transform: translateY(-6px);
+}
+
+.tradicion-icono {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.tradicion-card h4 {
+  color: var(--rojo);
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.tradicion-card p {
+  color: var(--oscuro);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* FRASE FINAL */
+
+.frase-navidad {
+  background-color: var(--crema);
+  border-left: 5px solid var(--dorado);
+  padding: 30px;
+  margin-top: 40px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.frase-navidad span {
+  font-size: 40px;
+  color: var(--rojo);
+}
+
+.frase-navidad h3 {
+  color: var(--verde);
+  font-size: 21px;
+  line-height: 1.6;
+  max-width: 750px;
+  margin: 10px auto;
+}
+
+.frase-navidad p {
+  color: var(--rojo);
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+  .grid-tradiciones {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-tradiciones {
+    grid-template-columns: 1fr;
+  }
+
+  .tradiciones-portada h2 {
+    font-size: 27px;
+  }
+}
+
+/* DETALLES TIPOGRÁFICOS GENERALES */
+
+.encabezado h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+main h2 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.tarjeta-interactiva button {
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+p {
+  font-weight: 400;
+}
+
+/* SECCIÓN DE REDES SOCIALES */
+
+.seccion-redes {
+  background-color: #E9DDC5;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.seccion-redes h3 {
+  color: var(--verde);
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.seccion-redes p {
+  margin-bottom: 20px;
+}
+
+.enlaces-redes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.enlaces-redes a {
+  background-color: var(--rojo);
+  color: white;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.enlaces-redes a:hover {
+  background-color: var(--verde);
+  transform: translateY(-3px);
+}
+
+/* PIE DE PÁGINA */
+
+.pie-pagina {
+  background-color: var(--verde);
+  color: var(--crema);
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.pie-pagina h3 {
+  color: var(--dorado);
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.linea-dorada {
+  width: 100px;
+  height: 2px;
+  background-color: var(--dorado);
+  margin: 20px auto;
+}
+
+.derechos {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.creador {
+  font-size: 13px;
+  color: var(--dorado);
+}
+
